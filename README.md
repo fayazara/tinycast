@@ -31,6 +31,7 @@ CPU churn. Just SwiftUI + AppKit with zero dependencies. It's fast because there
 - **Clipboard history** — text and images, searchable, pasted back into the app you were using.
 - **Snippets** — reusable Markdown templates with dynamic placeholders, arguments, nested references
   and optional keyword expansion.
+- **Camera preview** — check your framing, mirror or switch cameras, and copy a photo.
 - **Global hotkey** — one shortcut summons the palette from anywhere.
 - **Per-app hotkeys** — bind a key to an app; press it to toggle (focus/hide).
 
@@ -57,6 +58,9 @@ directly from Releases instead, clear it once: `xattr -dr com.apple.quarantine
 permission snippet keyword expansion needs. You're prompted when you first use a feature that needs
 it; grant access in **System Settings → Privacy & Security → Accessibility**. Snippets ship
 disabled, and keystrokes are matched locally, never stored and never sent anywhere.
+
+**Camera** — requested only when you open the **Open Camera** command. Photos you take are copied
+to the clipboard and included in Tinycast's local clipboard history.
 
 ## Using it
 
