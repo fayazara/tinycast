@@ -1,0 +1,33 @@
+README.md
+  s_b946dff93fab58::t_e54229c40f65a6 18,45-47
+Tinycast.xcodeproj/project.pbxproj
+  s_b946dff93fab58::t_230945ca6af7a0 10,85,163-170,272,461
+Tinycast/Core/AppCore.swift
+  s_b946dff93fab58::t_74ad7bf02cfbd7 105,202,272-274
+Tinycast/Core/CommandRegistry.swift
+  s_b946dff93fab58::t_9878c42a066e5f 7,20,35
+Tinycast/Core/Paster.swift
+  s_b946dff93fab58::t_f4e3e391e58e43 33-41
+Tinycast/Core/Permissions.swift
+  s_b946dff93fab58::t_3f4e43ca07530a 26-34
+Tinycast/Features/Camera/CameraView.swift
+  s_b946dff93fab58::t_9087d41079f954 1-885
+Tinycast/Info.plist
+  s_b946dff93fab58::t_b8f398c1be4e54 29-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "4ba0c0559416b6cc98dde161086bfca9202e2970",
+  "prompts": {},
+  "sessions": {
+    "s_b946dff93fab58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fae10-46e5-7672-a402-251bad6eee57",
+        "model": "unknown"
+      },
+      "human_author": "Fayaz Ahmed <fayazara@gmail.com>"
+    }
+  }
+}
